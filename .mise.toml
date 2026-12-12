@@ -1,18 +1,15 @@
 [tools]
-  go            = "1.27.4"
-  node          = "22.22.0"
-  pnpm          = "11.22.0"
-  python        = "3.12.12"
-  uv            = "0.11.6"
-  golangci-lint = "2.13.1"
-  hadolint      = "2.14.0"
+go = "1.27.5"
+node = "24"
+pnpm = "latest"
+python = "3.15"
+uv = "latest"
+golangci-lint = "2.16.0"
+hadolint = "2.14.0"
 
 [env]
-
-  [env._]
-
-    [env._.python]
-
-      [env._.python.venv]
-        create = true
-        path   = ".venv"
+[env._]
+[env._.python]
+[env._.python.venv]
+create = true
+path = ".venv"
