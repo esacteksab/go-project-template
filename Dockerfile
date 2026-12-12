@@ -1,4 +1,4 @@
-FROM esacteksab/go:1.27.4-2026-11-27@sha256:a0450197f10c53e4d44d991e2ea370b993f3a85ae4d1984069e5b93809e94e9e
+FROM esacteksab/go:1.27.5-2026-12-11@sha256:43c0842fcd86e1a2ce9004d6a14affbfef43e2b02c3267e03383ba2d3f6ca77e
 # Set GOMODCACHE explicitly (still good practice)
 ENV GOMODCACHE=/go/pkg/mod
 
